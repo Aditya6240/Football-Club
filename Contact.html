@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Football Academy</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Contact.css">
+</head>
+
+<body>
+    <!-- Football Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="football-loader">
+            <div class="football-emoji">⚽</div>
+            <div class="football-shadow"></div>
+
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="assets/Logo.png" alt="Logo" height="80" class="me-2">
+                <span>Indian Elite Academy</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link " href="Program.html">Programs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- Enhanced scroll progress indicator -->
+    <div class="iefa-scroll-progress-container">
+        <div class="iefa-scroll-progress-bar"></div>
+    </div>
+
+    <!-- Enhanced Hero Banner -->
+    <section class="iefa-hero-banner">
+        <div class="iefa-breadcrumb-navigation">
+            <a href="#" class="me-2">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <span class="ms-2">Contact Us</span>
+        </div>
+        <div class="iefa-hero-content">
+            <h1 class="iefa-hero-title">CONTACT US</h1>
+            <p class="iefa-hero-subtitle">Ready to kick off your elite training journey? Get in touch with us and
+                discover your football potential!</p>
+        </div>
+    </section>
+
+    <!-- Enhanced Contact Info Cards -->
+    <section class="iefa-contact-info-section">
+        <div class="container">
+            <div class="iefa-contact-cards-grid iefa-fade-in">
+                <div class="iefa-contact-info-card">
+                    <div class="iefa-contact-card-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="iefa-contact-card-title">CALL US</h3>
+                    <p class="iefa-contact-card-description">Speak directly with our experienced team</p>
+                    <p><strong><a href="tel:+919876543210" class="iefa-contact-card-link">+91 98765 43210</a></strong>
+                    </p>
+                    <p><small>Mon-Fri: 9:00 AM - 6:00 PM</small></p>
+                </div>
+
+                <div class="iefa-contact-info-card">
+                    <div class="iefa-contact-card-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="iefa-contact-card-title">EMAIL US</h3>
+                    <p class="iefa-contact-card-description">Send us your detailed inquiries</p>
+                    <p><strong><a href="mailto:info@elitefootball.in"
+                                class="iefa-contact-card-link">info@elitefootball.in</a></strong></p>
+                    <p><small>We respond within 24 hours</small></p>
+                </div>
+
+                <div class="iefa-contact-info-card">
+                    <div class="iefa-contact-card-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="iefa-contact-card-title">VISIT US</h3>
+                    <p class="iefa-contact-card-description">Tour our world-class training facility</p>
+                    <p><strong>123 Football Lane, Bagalur<br>Bangalore - 560037, Karnataka</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Main Contact Section -->
+    <section class="iefa-main-contact-section">
+        <div class="container">
+            <div class="iefa-contact-main-container iefa-fade-in">
+                <!-- Enhanced Contact Form -->
+                <div class="iefa-contact-form-wrapper">
+                    <div class="iefa-success-message" id="iefahSuccessMessage">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Thank you! We'll respond within 2 business days.</span>
+                    </div>
+
+                    <h2 class="iefa-form-title">FEEL FREE TO<br>CONTACT WITH<br>US ANYTIME</h2>
+                    <p class="iefa-form-subtitle">Provide comprehensive details about your football aspirations. Our
+                        expert coaches will guide you through the best training programs tailored to your skill level
+                        and goals.</p>
+
+                    <form id="iefaContactForm">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="iefa-form-group">
+                                    <label for="iefaName" class="iefa-form-label">Full Name *</label>
+                                    <input type="text" id="iefaName" name="name" class="iefa-form-input"
+                                        placeholder="Player/Parent Name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="iefa-form-group">
+                                    <label for="iefaInquiryType" class="iefa-form-label">Inquiry Type *</label>
+                                    <select id="iefaInquiryType" name="inquiryType" class="iefa-form-input" required>
+                                        <option value="">Select your inquiry</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="residential">Residential Program</option>
+                                        <option value="non-residential">Non-Residential Program</option>
+                                        <option value="trial">Book a Trial Session</option>
+                                        <option value="youth">Youth Development</option>
+                                        <option value="professional">Professional Training</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="iefa-form-group">
+                                    <label for="iefaEmail" class="iefa-form-label">Email Address *</label>
+                                    <input type="email" id="iefaEmail" name="email" class="iefa-form-input"
+                                        placeholder="your.email@example.com" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="iefa-form-group">
+                                    <label for="iefaPhone" class="iefa-form-label">Phone Number</label>
+                                    <input type="tel" id="iefaPhone" name="phone" class="iefa-form-input"
+                                        placeholder="+91 98765 43210">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="iefa-form-group">
+                            <label for="iefaMessage" class="iefa-form-label">Your Message *</label>
+                            <textarea id="iefaMessage" name="message" class="iefa-form-input iefa-form-textarea"
+                                placeholder="Tell us about your football goals, age group, experience level, preferred training schedule, or any specific questions about our programs..."
+                                rows="6" required></textarea>
+                        </div>
+
+                        <!-- Enhanced honeypot field -->
+                        <input type="text" name="website" style="display: none;" tabindex="-1" autocomplete="off">
+
+                        <button type="submit" class="iefa-submit-button">
+                            <i class="fas fa-paper-plane me-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Enhanced Contact Info Sidebar -->
+                <div class="iefa-contact-sidebar">
+                    <div class="iefa-sidebar-card">
+                        <h4 class="iefa-sidebar-title">Contact Information</h4>
+
+                        <div class="iefa-info-item">
+                            <div class="iefa-info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="iefa-info-content">
+                                <strong class="iefa-info-label">Phone</strong>
+                                <span class="iefa-info-value"><a href="tel:+919876543210" class="iefa-info-link">+91
+                                        98765 43210</a></span>
+                            </div>
+                        </div>
+
+                        <div class="iefa-info-item">
+                            <div class="iefa-info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="iefa-info-content">
+                                <strong class="iefa-info-label">Email</strong>
+                                <span class="iefa-info-value"><a href="mailto:info@elitefootball.in"
+                                        class="iefa-info-link">info@elitefootball.in</a></span>
+                            </div>
+                        </div>
+
+                        <div class="iefa-info-item">
+                            <div class="iefa-info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="iefa-info-content">
+                                <strong class="iefa-info-label">Address</strong>
+                                <span class="iefa-info-value">123 Football Lane, Bagalur<br>Bangalore - 560037,
+                                    Karnataka, India</span>
+                            </div>
+                        </div>
+
+                        <div class="iefa-info-item">
+                            <div class="iefa-info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="iefa-info-content">
+                                <strong class="iefa-info-label">Operating Hours</strong>
+                                <span class="iefa-info-value">Mon-Fri: 9:00 AM - 6:00 PM<br>Sat-Sun: By
+                                    appointment</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="iefa-sidebar-card iefa-social-media-section">
+                        <h4 class="iefa-sidebar-title">Follow Our Journey</h4>
+                        <div class="iefa-social-links-grid">
+                            <a href="#" class="iefa-social-link" target="_blank" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="iefa-social-link" target="_blank" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="iefa-social-link" target="_blank" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="iefa-social-link" target="_blank" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enhanced Map Section -->
+            <div class="iefa-map-section iefa-fade-in">
+                <div class="iefa-map-container">
+                    <!-- Google Maps Embed - Replace the src URL with your actual Google Maps embed URL -->
+                    <iframe class="iefa-google-map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.8661900423123!2d77.78947751482202!3d13.089622290779991!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae0d6e4b8e8e8b%3A0x1234567890abcdef!2sBagalur%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0; border-radius: var(--iefa-border-radius-md);"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        title="Indian Elite Football Academy Location">
+                    </iframe>
+
+                    <!-- Map Overlay for Enhanced Styling -->
+                    <div class="iefa-map-overlay">
+                        <div class="iefa-map-info-card">
+                            <div class="iefa-map-info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="iefa-map-info-content">
+                                <h4>Indian Elite Football Academy</h4>
+                                <p>123 Football Lane, Bagalur<br>Bangalore - 560037, Karnataka</p>
+                                <a href="https://maps.google.com/?q=123+Football+Lane,+Bagalur,+Bangalore"
+                                    target="_blank" class="iefa-map-directions-btn">
+                                    <i class="fas fa-directions"></i>
+                                    Get Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced FAQ Section -->
+    <section class="iefa-faq-section">
+        <div class="container">
+            <div class="iefa-faq-container iefa-fade-in">
+                <h2 class="iefa-section-title">FREQUENTLY ASKED QUESTIONS</h2>
+
+                <div class="iefa-faq-item">
+                    <button class="iefa-faq-question" onclick="toggleIEFAFAQ(this)">
+                        <span>What qualifications do your coaches have?</span>
+                        <div class="iefa-faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </button>
+                    <div class="iefa-faq-answer">
+                        <div class="iefa-faq-answer-content">
+                            Our coaching staff consists of UEFA and AFC certified professionals, former professional
+                            players, and experienced youth development specialists. All coaches undergo continuous
+                            professional development and are trained in modern football methodologies, sports
+                            psychology, and player safety protocols.
+                        </div>
+                    </div>
+                </div>
+                <div class="iefa-faq-item">
+                    <button class="iefa-faq-question" onclick="toggleIEFAFAQ(this)">
+                        <span>What qualifications do your coaches have?</span>
+                        <div class="iefa-faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </button>
+                    <div class="iefa-faq-answer">
+                        <div class="iefa-faq-answer-content">
+                            Our coaching staff consists of UEFA and AFC certified professionals, former professional
+                            players, and
+                            experienced youth development specialists. All coaches undergo continuous professional
+                            development and are
+                            trained in modern football methodologies, sports psychology, and player safety protocols.
+                        </div>
+                    </div>
+
+                </div>
+                <div class="iefa-faq-item">
+                    <button class="iefa-faq-question" onclick="toggleIEFAFAQ(this)">
+                        <span>What qualifications do your coaches have?</span>
+                        <div class="iefa-faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </button>
+                    <div class="iefa-faq-answer">
+                        <div class="iefa-faq-answer-content">
+                            Our coaching staff consists of UEFA and AFC certified professionals, former professional
+                            players, and
+                            experienced youth development specialists. All coaches undergo continuous professional
+                            development and are
+                            trained in modern football methodologies, sports psychology, and player safety protocols.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Football Academy</h5>
+                    <p>Developing the next generation of football champions through professional training, modern
+                        facilities, and comprehensive development programs.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#about">About Us</a></li>
+                        <li class="mb-2"><a href="#programs">Programs</a></li>
+                        <li class="mb-2"><a href="#facilities">Facilities</a></li>
+                        <li class="mb-2"><a href="#coaches">Coaches</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Programs</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#residential">Residential Program</a></li>
+                        <li class="mb-2"><a href="#non-residential">Non-Residential</a></li>
+                        <li class="mb-2"><a href="#individual">Individual Training</a></li>
+                        <li class="mb-2"><a href="#camps">Summer Camps</a></li>
+                        <li class="mb-2"><a href="#tournaments">Tournaments</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2 text-warning"></i>Bangalore, Karnataka
+                        </li>
+                        <li class="mb-2"><i class="fas fa-phone me-2 text-warning"></i>+91 98765 43210</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2 text-warning"></i>info@footballacademy.in</li>
+                        <li class="mb-2"><i class="fas fa-clock me-2 text-warning"></i>Mon-Sat: 6AM-8PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Football Academy. All rights reserved. | Designed with ⚽ for champions.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Loading Animation
+    window.addEventListener('load', function () {
+        const loader = document.getElementById('loader');
+        setTimeout(() => {
+            loader.classList.add('hidden');
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 800);
+        }, 2000);
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function () {
+        const navbar = document.getElementById('navbar');
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                const offsetTop = target.offsetTop - 100;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+
+
+
+
+
+
+
+
+    // Enhanced scroll progress indicator
+    function updateScrollProgress() {
+        const scrollProgress = document.querySelector('.iefa-scroll-progress-bar');
+        const scrollPercent = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+        scrollProgress.style.width = Math.min(scrollPercent, 100) + '%';
+    }
+
+    window.addEventListener('scroll', updateScrollProgress);
+    window.addEventListener('resize', updateScrollProgress);
+
+    // Enhanced fade in animation on scroll
+    const observerOptions = {
+        threshold: 0.15,
+        rootMargin: '0px 0px -80px 0px'
+    };
+
+    const intersectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.classList.add('iefa-visible');
+                }, index * 100);
+            }
+        });
+    }, observerOptions);
+
+    // Observe all fade-in elements
+    document.querySelectorAll('.iefa-fade-in').forEach(el => {
+        intersectionObserver.observe(el);
+    });
+
+    // Enhanced Contact Form Submission
+    document.getElementById('iefaContactForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // Get form elements
+        const nameField = document.getElementById('iefaName');
+        const emailField = document.getElementById('iefaEmail');
+        const inquiryTypeField = document.getElementById('iefaInquiryType');
+        const messageField = document.getElementById('iefaMessage');
+        const honeypotField = document.querySelector('input[name="website"]');
+
+        // Get values
+        const name = nameField.value.trim();
+        const email = emailField.value.trim();
+        const inquiryType = inquiryTypeField.value;
+        const message = messageField.value.trim();
+        const honeypot = honeypotField.value;
+
+        // Check honeypot for spam
+        if (honeypot) {
+            console.log('Spam detected');
+            return; // Silent fail for bots
+        }
+
+        // Enhanced validation
+        if (!name || name.length < 2) {
+            showFieldError(nameField, 'Please enter a valid name (at least 2 characters)');
+            return;
+        }
+
+        if (!email || !isValidEmail(email)) {
+            showFieldError(emailField, 'Please enter a valid email address');
+            return;
+        }
+
+        if (!inquiryType) {
+            showFieldError(inquiryTypeField, 'Please select an inquiry type');
+            return;
+        }
+
+        if (!message || message.length < 10) {
+            showFieldError(messageField, 'Please enter a detailed message (at least 10 characters)');
+            return;
+        }
+
+        // Clear any existing errors
+        clearAllFieldErrors();
+
+        // Show loading state
+        const submitBtn = document.querySelector('.iefa-submit-button');
+        const originalText = submitBtn.innerHTML;
+
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending Message...';
+        submitBtn.disabled = true;
+        submitBtn.classList.add('iefa-loading');
+
+        // Simulate API call with enhanced feedback
+        setTimeout(() => {
+            // Show success message
+            const successMessage = document.getElementById('iefahSuccessMessage');
+            successMessage.classList.add('iefa-show');
+
+            // Reset form with animation
+            resetFormWithAnimation();
+
+            // Reset button
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('iefa-loading');
+
+            // Hide success message after 8 seconds
+            setTimeout(() => {
+                successMessage.classList.remove('iefa-show');
+            }, 8000);
+
+            // Smooth scroll to success message
+            successMessage.scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+            });
+
+            // Add celebration effect
+            createConfettiEffect();
+
+        }, 2500);
+    });
+
+    // Enhanced field validation functions
+    function isValidEmail(email) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return emailRegex.test(email);
+    }
+
+    function showFieldError(field, message) {
+        // Remove existing error
+        const existingError = field.parentElement.querySelector('.iefa-field-error');
+        if (existingError) {
+            existingError.remove();
+        }
+
+        // Add error styling
+        field.style.borderColor = '#e74c3c';
+        field.style.boxShadow = '0 0 0 3px rgba(231, 76, 60, 0.1)';
+
+        // Create error message
+        const errorDiv = document.createElement('div');
+        errorDiv.className = 'iefa-field-error';
+        errorDiv.style.cssText = `
+                color: #e74c3c;
+                font-size: 0.875rem;
+                margin-top: 0.5rem;
+                font-weight: 600;
+                animation: iefa-shake 0.5s ease-in-out;
+            `;
+        errorDiv.textContent = message;
+
+        field.parentElement.appendChild(errorDiv);
+
+        // Focus the field
+        field.focus();
+
+        // Auto-remove error on input
+        field.addEventListener('input', function () {
+            clearFieldError(this);
+        }, { once: true });
+    }
+
+    function clearFieldError(field) {
+        const errorDiv = field.parentElement.querySelector('.iefa-field-error');
+        if (errorDiv) {
+            errorDiv.remove();
+        }
+        field.style.borderColor = '';
+        field.style.boxShadow = '';
+    }
+
+    function clearAllFieldErrors() {
+        document.querySelectorAll('.iefa-field-error').forEach(error => error.remove());
+        document.querySelectorAll('.iefa-form-input').forEach(field => {
+            field.style.borderColor = '';
+            field.style.boxShadow = '';
+        });
+    }
+
+    function resetFormWithAnimation() {
+        const form = document.getElementById('iefaContactForm');
+        form.style.opacity = '0.5';
+        form.style.transform = 'scale(0.98)';
+
+        setTimeout(() => {
+            form.reset();
+            form.style.opacity = '1';
+            form.style.transform = 'scale(1)';
+        }, 300);
+    }
+
+    function createConfettiEffect() {
+        // Simple confetti effect
+        const colors = ['#ff6b35', '#ff8c42', '#ffab73', '#ffc299'];
+        const confettiCount = 50;
+
+        for (let i = 0; i < confettiCount; i++) {
+            const confetti = document.createElement('div');
+            confetti.style.cssText = `
+                    position: fixed;
+                    width: 10px;
+                    height: 10px;
+                    background: ${colors[Math.floor(Math.random() * colors.length)]};
+                    top: -10px;
+                    left: ${Math.random() * 100}vw;
+                    z-index: 10000;
+                    border-radius: 50%;
+                    pointer-events: none;
+                    animation: iefa-confetti-fall ${2 + Math.random() * 3}s linear forwards;
+                `;
+
+            document.body.appendChild(confetti);
+
+            setTimeout(() => {
+                confetti.remove();
+            }, 5000);
+        }
+    }
+
+    // Enhanced FAQ Toggle Function
+    function toggleIEFAFAQ(button) {
+        const answer = button.nextElementSibling;
+        const icon = button.querySelector('.iefa-faq-icon i');
+        const isActive = button.classList.contains('iefa-faq-active');
+
+        // Close all other FAQs
+        document.querySelectorAll('.iefa-faq-question').forEach(q => {
+            if (q !== button) {
+                q.classList.remove('iefa-faq-active');
+                q.nextElementSibling.classList.remove('iefa-faq-active');
+            }
+        });
+
+        // Toggle current FAQ
+        if (isActive) {
+            button.classList.remove('iefa-faq-active');
+            answer.classList.remove('iefa-faq-active');
+        } else {
+            button.classList.add('iefa-faq-active');
+            answer.classList.add('iefa-faq-active');
+
+            // Smooth scroll to question
+            setTimeout(() => {
+                button.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+            }, 300);
+        }
+    }
+
+    // Enhanced map functionality
+    function initializeGoogleMap() {
+        const mapContainer = document.querySelector('.iefa-map-container');
+        const mapFrame = document.querySelector('.iefa-google-map');
+
+        if (mapFrame) {
+            // Add loading state
+            mapContainer.classList.add('iefa-loading');
+
+            // Remove loading state when map loads
+            mapFrame.addEventListener('load', function () {
+                setTimeout(() => {
+                    mapContainer.classList.remove('iefa-loading');
+                }, 500);
+            });
+
+            // Handle map load errors
+            mapFrame.addEventListener('error', function () {
+                mapContainer.classList.remove('iefa-loading');
+                console.log('Map failed to load');
+
+                // Create fallback content
+                const fallback = document.createElement('div');
+                fallback.className = 'iefa-map-fallback';
+                fallback.innerHTML = `
+                        <div style="
+                            background: var(--iefa-orange-gradient);
+                            color: white;
+                            height: 100%;
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+                            text-align: center;
+                            padding: 2rem;
+                        ">
+                            <i class="fas fa-map-marker-alt" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                            <h3>Indian Elite Football Academy</h3>
+                            <p>123 Football Lane, Bagalur<br>Bangalore - 560037, Karnataka</p>
+                            <button onclick="window.open('https://maps.google.com/?q=123+Football+Lane,+Bagalur,+Bangalore', '_blank')" 
+                                    style="
+                                        background: white;
+                                        color: var(--iefa-primary-orange);
+                                        border: none;
+                                        padding: 10px 20px;
+                                        border-radius: 20px;
+                                        font-weight: 600;
+                                        margin-top: 1rem;
+                                        cursor: pointer;
+                                    ">
+                                Open in Google Maps
+                            </button>
+                        </div>
+                    `;
+
+                mapContainer.appendChild(fallback);
+                this.style.display = 'none';
+            });
+        }
+    }
+
+    // Initialize map interactions
+    function initializeMapInteractions() {
+        const directionsBtn = document.querySelector('.iefa-map-directions-btn');
+
+        if (directionsBtn) {
+            directionsBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                // Add click animation
+                this.style.transform = 'translateY(-2px) scale(0.95)';
+
+                setTimeout(() => {
+                    this.style.transform = 'translateY(-2px) scale(1)';
+
+                    // Open Google Maps directions
+                    const address = "123 Football Lane, Bagalur, Bangalore - 560037, Karnataka, India";
+                    const mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(address)}`;
+                    window.open(mapsUrl, '_blank');
+                }, 150);
+            });
+        }
+    }
+
+    // Enhanced hover effects for interactive elements
+    function addEnhancedHoverEffects() {
+        const interactiveElements = document.querySelectorAll(`
+                .iefa-contact-info-card, 
+                .iefa-info-item, 
+                .iefa-faq-item,
+                .iefa-social-link,
+                .iefa-submit-button
+            `);
+
+        interactiveElements.forEach(element => {
+            element.addEventListener('mouseenter', function () {
+                this.style.transition = 'all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            });
+
+            element.addEventListener('mouseleave', function () {
+                this.style.transition = 'all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            });
+        });
+    }
+
+    // Enhanced form field interactions
+    function initializeFormEnhancements() {
+        const formFields = document.querySelectorAll('.iefa-form-input');
+
+        formFields.forEach(field => {
+            // Focus effects
+            field.addEventListener('focus', function () {
+                this.parentElement.style.transform = 'scale(1.02)';
+                this.style.transform = 'translateY(-2px)';
+            });
+
+            field.addEventListener('blur', function () {
+                this.parentElement.style.transform = 'scale(1)';
+                this.style.transform = 'translateY(0)';
+            });
+
+            // Real-time validation feedback
+            field.addEventListener('input', function () {
+                if (this.value.trim()) {
+                    this.style.borderColor = 'var(--iefa-primary-orange)';
+                    this.style.boxShadow = '0 0 0 2px rgba(255, 107, 53, 0.1)';
+                } else {
+                    this.style.borderColor = '';
+                    this.style.boxShadow = '';
+                }
+            });
+        });
+    }
+
+    // Enhanced social media interactions
+    function initializeSocialMediaTracking() {
+        document.querySelectorAll('.iefa-social-link').forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const platform = this.querySelector('i').classList.contains('fa-facebook-f') ? 'Facebook' :
+                    this.querySelector('i').classList.contains('fa-instagram') ? 'Instagram' :
+                        this.querySelector('i').classList.contains('fa-twitter') ? 'Twitter' : 'YouTube';
+
+                // Add click animation
+                this.style.transform = 'translateY(-8px) scale(1.2)';
+
+                setTimeout(() => {
+                    this.style.transform = 'translateY(-8px) scale(1.15)';
+                    alert(`Opening ${platform} page...`);
+                    // In real implementation, replace with actual social media URLs
+                }, 200);
+            });
+        });
+    }
+
+    // Enhanced contact link tracking
+    function initializeContactTracking() {
+        document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach(link => {
+            link.addEventListener('click', function () {
+                const type = this.href.startsWith('tel:') ? 'Phone' : 'Email';
+                console.log(`${type} contact initiated:`, this.href);
+
+                // Add visual feedback
+                this.style.transform = 'scale(1.05)';
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                }, 200);
+            });
+        });
+    }
+
+    // Smooth scrolling for internal links
+    function initializeSmoothScrolling() {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    }
+
+    // Enhanced loading animations
+    function initializeLoadingAnimations() {
+        const animatedElements = document.querySelectorAll('.iefa-contact-info-card');
+
+        window.addEventListener('load', () => {
+            animatedElements.forEach((element, index) => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(30px)';
+
+                setTimeout(() => {
+                    element.style.transition = 'all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }, index * 200 + 500);
+            });
+        });
+    }
+
+    // Enhanced form tooltips
+    function initializeFormTooltips() {
+        const tooltips = {
+            'iefaName': 'Enter the player\'s full name or parent\'s name for contact',
+            'iefaEmail': 'We\'ll use this email to send program information and updates',
+            'iefaPhone': 'Optional - Provide for quick follow-up calls and SMS updates',
+            'iefaInquiryType': 'Select the specific program or service you\'re interested in',
+            'iefaMessage': 'Share your football goals, experience level, and any specific questions'
+        };
+
+        Object.keys(tooltips).forEach(fieldId => {
+            const field = document.getElementById(fieldId);
+            if (field) {
+                field.title = tooltips[fieldId];
+                field.setAttribute('data-tooltip', tooltips[fieldId]);
+            }
+        });
+    }
+
+    // Performance optimization - Intersection Observer for heavy elements
+    function initializeLazyLoading() {
+        const lazyElements = document.querySelectorAll('.iefa-map-container, .iefa-social-links-grid');
+        const lazyObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('iefa-loaded');
+                    lazyObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        lazyElements.forEach(el => lazyObserver.observe(el));
+    }
+
+    // Enhanced accessibility features
+    function initializeAccessibilityFeatures() {
+        // Add keyboard navigation for FAQ items
+        document.querySelectorAll('.iefa-faq-question').forEach(button => {
+            button.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    this.click();
+                }
+            });
+        });
+
+        // Add focus indicators
+        document.querySelectorAll('button, a, input, select, textarea').forEach(element => {
+            element.addEventListener('focus', function () {
+                this.style.outline = '2px solid var(--iefa-primary-orange)';
+                this.style.outlineOffset = '2px';
+            });
+
+            element.addEventListener('blur', function () {
+                this.style.outline = '';
+                this.style.outlineOffset = '';
+            });
+        });
+    }
+
+    // Enhanced error handling
+    function initializeErrorHandling() {
+        window.addEventListener('error', function (e) {
+            console.log('An error occurred:', e.error);
+            // In production, send error to logging service
+        });
+
+        // Handle form submission errors
+        document.getElementById('iefaContactForm').addEventListener('error', function (e) {
+            console.log('Form error:', e);
+            alert('There was an issue submitting your form. Please try again.');
+        });
+    }
+
+    // Enhanced responsive adjustments
+    function handleResponsiveAdjustments() {
+        const mediaQuery = window.matchMedia('(max-width: 768px)');
+
+        function handleMobileView(e) {
+            const heroTitle = document.querySelector('.iefa-hero-title');
+            const formTitle = document.querySelector('.iefa-form-title');
+
+            if (e.matches) {
+                // Mobile adjustments
+                heroTitle.style.fontSize = 'clamp(2rem, 8vw, 3rem)';
+                formTitle.style.fontSize = '1.8rem';
+            } else {
+                // Desktop adjustments
+                heroTitle.style.fontSize = '';
+                formTitle.style.fontSize = '';
+            }
+        }
+
+        mediaQuery.addListener(handleMobileView);
+        handleMobileView(mediaQuery);
+    }
+
+    // Initialize all enhancements when DOM is loaded
+    document.addEventListener('DOMContentLoaded', function () {
+        addEnhancedHoverEffects();
+        initializeFormEnhancements();
+        initializeSocialMediaTracking();
+        initializeContactTracking();
+        initializeSmoothScrolling();
+        initializeLoadingAnimations();
+        initializeFormTooltips();
+        initializeLazyLoading();
+        initializeAccessibilityFeatures();
+        initializeErrorHandling();
+        initializeGoogleMap();
+        initializeMapInteractions();
+        handleResponsiveAdjustments();
+
+        // Initial scroll progress update
+        updateScrollProgress();
+
+        console.log('Indian Elite Football Academy - Contact Page Initialized');
+    });
+
+    // Enhanced performance monitoring
+    if ('performance' in window) {
+        window.addEventListener('load', function () {
+            const loadTime = performance.timing.loadEventEnd - performance.timing.navigationStart;
+            console.log(`Page loaded in ${loadTime}ms`);
+
+            // Log performance metrics (in production, send to analytics)
+            const perfData = {
+                loadTime: loadTime,
+                domContentLoaded: performance.timing.domContentLoadedEventEnd - performance.timing.navigationStart,
+                firstPaint: performance.getEntriesByType('paint')[0]?.startTime || 0
+            };
+
+            console.log('Performance metrics:', perfData);
+        });
+    }
+</script>
+
+</html>

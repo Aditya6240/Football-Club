@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs - Football Academy</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Program.css">
+
+</head>
+
+<body>
+    <!-- Football Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="football-loader">
+            <div class="football"></div>
+            <div class="football-shadow"></div>
+            <div class="loader-text">LOADING</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="logo-placeholder">LOGO</div>
+                Football Academy
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#programs">Programs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1>
+                            FOOTBALL IS A GAME WITH
+                            <span class="highlight">HAPPINESS</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Welcome to our comprehensive football programs where we focus not just on skill development,
+                            but also on creating joyful and memorable experiences. Find the perfect program for your
+                            football journey.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#programs" class="cta-primary">
+                                Get Started Now <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#video" class="cta-secondary">
+                                <i class="fas fa-play-circle"></i> Online Streaming
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Football Player" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section class="goals-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">FITNESS IS ULTIMATE GOAL</h2>
+            <p class="section-subtitle fade-in-up">
+                Providing a comprehensive development approach with complete courses, including athlete types such as
+                technique, physical fitness, conditioning, and smart strategies.
+            </p>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card fade-in-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3 class="feature-title">Training Grounds</h3>
+                        <p class="feature-description">
+                            Professional medical support with qualified physiotherapists and rehabilitation specialists
+                            for injury prevention and recovery.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card fade-in-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3 class="feature-title">Youth Academy</h3>
+                        <p class="feature-description">
+                            Specialized programs for young talent development, focusing on age-appropriate training and
+                            long-term athletic growth.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card fade-in-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="feature-title">Player Lounge</h3>
+                        <p class="feature-description">
+                            Comfortable recreational areas for players to relax, socialize, and build team chemistry
+                            outside of training
+                            sessions.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card fade-in-up">
+                        <div class="feature-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 class="feature-title">Medical and Rehab</h3>
+                        <p class="feature-description">
+                            State-of-the-art training facilities with professional-grade equipment for comprehensive
+                            skill development and
+                            physical conditioning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs-section" id="programs">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Our Training Programs</h2>
+            <p class="section-subtitle fade-in-up">
+                Choose from our comprehensive range of training programs designed for different commitment levels and
+                goals.
+            </p>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="program-card fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Residential Program" class="program-image">
+                        <div class="program-content">
+                            <div class="program-badge">Full-Time</div>
+                            <h3 class="program-title">Residential Program</h3>
+                            <p class="program-description">
+                                Comprehensive boarding program for dedicated young footballers aged 12-18 with 24/7
+                                access to world-class facilities.
+                            </p>
+                            <ul class="program-features">
+                                <li>Daily intensive training sessions</li>
+                                <li>On-campus accommodation</li>
+                                <li>Academic integration</li>
+                                <li>Professional coaching staff</li>
+                                <li>Sports psychology guidance</li>
+                            </ul>
+                            <a href="#" class="program-cta">Apply for Residential Program</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="program-card fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Non-Residential Program" class="program-image">
+                        <div class="program-content">
+                            <div class="program-badge">Part-Time</div>
+                            <h3 class="program-title">Non-Residential Program</h3>
+                            <p class="program-description">
+                                Perfect for local players who want professional training while continuing their regular
+                                education with flexible scheduling.
+                            </p>
+                            <ul class="program-features">
+                                <li>Flexible training schedule</li>
+                                <li>Age-appropriate development</li>
+                                <li>Weekend matches</li>
+                                <li>Progress tracking</li>
+                                <li>Parent-coach communication</li>
+                            </ul>
+                            <a href="#" class="program-cta">Book a Trial Class</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="program-card fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Individual Training" class="program-image">
+                        <div class="program-content">
+                            <div class="program-badge">Elite</div>
+                            <h3 class="program-title">High-Performance Training</h3>
+                            <p class="program-description">
+                                Personalized one-on-one sessions designed for elite players with customized training
+                                plans based on individual goals.
+                            </p>
+                            <ul class="program-features">
+                                <li>Personalized 1-on-1 sessions</li>
+                                <li>Customized training plans</li>
+                                <li>Elite player development</li>
+                                <li>Mental conditioning</li>
+                                <li>Professional trial preparation</li>
+                            </ul>
+                            <a href="#" class="program-cta">Book Individual Training</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5">
+                    <div class="video-content fade-in-up">
+                        <h2>FOOTBALL IS EVERYTHING</h2>
+                        <p>
+                            Discover a comprehensive philosophy of goal achievement, including athlete's sports such as
+                            soccer, racing features, football, basketball, gym exercises, and indoor sports, using the
+                            latest gym technology.
+                        </p>
+                        <a href="#" class="cta-primary">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="video-grid fade-in-up">
+                        <div class="video-item large">
+                            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Training Session">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Match Highlights">
+                        </div>
+                        <div class="video-item">
+                            <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Skills Training">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Football Academy</h5>
+                    <p>Developing the next generation of football champions through professional training, modern
+                        facilities, and comprehensive development programs.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#about">About Us</a></li>
+                        <li class="mb-2"><a href="#programs">Programs</a></li>
+                        <li class="mb-2"><a href="#facilities">Facilities</a></li>
+                        <li class="mb-2"><a href="#coaches">Coaches</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Programs</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#residential">Residential Program</a></li>
+                        <li class="mb-2"><a href="#non-residential">Non-Residential</a></li>
+                        <li class="mb-2"><a href="#individual">Individual Training</a></li>
+                        <li class="mb-2"><a href="#camps">Summer Camps</a></li>
+                        <li class="mb-2"><a href="#tournaments">Tournaments</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2 text-warning"></i>Bangalore, Karnataka
+                        </li>
+                        <li class="mb-2"><i class="fas fa-phone me-2 text-warning"></i>+91 98765 43210</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2 text-warning"></i>info@footballacademy.in</li>
+                        <li class="mb-2"><i class="fas fa-clock me-2 text-warning"></i>Mon-Sat: 6AM-8PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Football Academy. All rights reserved. | Designed with ⚽ for champions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Loading Animation
+        window.addEventListener('load', function () {
+            const loader = document.getElementById('loader');
+            setTimeout(() => {
+                loader.classList.add('hidden');
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 800);
+            }, 2000);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 100;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in-up elements
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Enhanced hover effects for program cards
+        document.querySelectorAll('.program-card').forEach(card => {
+            card.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-12px) scale(1.02)';
+            });
+
+            card.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Enhanced hover effects for feature cards
+        document.querySelectorAll('.feature-card').forEach(card => {
+            card.addEventListener('mouseenter', function () {
+                const icon = this.querySelector('.feature-icon');
+                icon.style.transform = 'scale(1.1) rotate(10deg)';
+            });
+
+            card.addEventListener('mouseleave', function () {
+                const icon = this.querySelector('.feature-icon');
+                icon.style.transform = 'scale(1) rotate(0deg)';
+            });
+        });
+
+        // Parallax effect for hero section
+        window.addEventListener('scroll', function () {
+            const scrolled = window.pageYOffset;
+            const parallax = document.querySelector('.hero-section');
+            if (parallax) {
+                const speed = scrolled * 0.5;
+                parallax.style.transform = `translateY(${speed}px)`;
+            }
+        });
+
+        // Enhanced CTA button effects
+        document.querySelectorAll('.cta-primary').forEach(btn => {
+            btn.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-3px) scale(1.05)';
+            });
+
+            btn.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Add active states for navigation
+        document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+            link.addEventListener('click', function (e) {
+                // Remove active class from all links
+                document.querySelectorAll('.navbar-nav .nav-link').forEach(l => l.classList.remove('active'));
+                // Add active class to clicked link
+                this.classList.add('active');
+            });
+        });
+
+        // Add typing effect to hero title
+        function typeWriter() {
+            const text = "FOOTBALL IS A GAME WITH HAPPINESS";
+            const titleElement = document.querySelector('.hero-content h1');
+            if (titleElement) {
+                titleElement.innerHTML = '';
+                let i = 0;
+                function type() {
+                    if (i < text.length) {
+                        if (text.charAt(i) === 'H' && text.substring(i, i + 9) === 'HAPPINESS') {
+                            titleElement.innerHTML += '<span class="highlight">HAPPINESS</span>';
+                            i += 9;
+                        } else {
+                            titleElement.innerHTML += text.charAt(i);
+                            i++;
+                        }
+                        setTimeout(type, 100);
+                    }
+                }
+                setTimeout(type, 1000);
+            }
+        }
+
+        // Counter animation for stats
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const increment = target / 100;
+                let current = 0;
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    counter.textContent = Math.floor(current);
+
+                    if (current >= target) {
+                        counter.textContent = target;
+                        clearInterval(timer);
+                    }
+                }, 20);
+            });
+        }
+
+        // Add floating animation to cards
+        function addFloatingAnimation() {
+            const cards = document.querySelectorAll('.feature-card, .program-card');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.2}s`;
+                card.style.animation = 'float 6s ease-in-out infinite';
+            });
+        }
+
+        // Initialize animations after page load
+        window.addEventListener('load', function () {
+            setTimeout(() => {
+                typeWriter();
+                addFloatingAnimation();
+                if (document.querySelector('.counter')) {
+                    animateCounters();
+                }
+            }, 2500);
+        });
+
+        // Add mouse cursor trail effect
+        let mouseTrail = [];
+        document.addEventListener('mousemove', function (e) {
+            mouseTrail.push({ x: e.clientX, y: e.clientY, time: Date.now() });
+
+            // Limit trail length
+            if (mouseTrail.length > 10) {
+                mouseTrail.shift();
+            }
+
+            // Remove old trail points
+            mouseTrail = mouseTrail.filter(point => Date.now() - point.time < 1000);
+        });
+
+        // Add scroll progress indicator
+        function addScrollProgress() {
+            const progressBar = document.createElement('div');
+            progressBar.className = 'scroll-progress';
+            progressBar.innerHTML = '<div class="scroll-progress-bar"></div>';
+            document.body.appendChild(progressBar);
+
+            window.addEventListener('scroll', function () {
+                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const progress = (window.pageYOffset / totalHeight) * 100;
+                document.querySelector('.scroll-progress-bar').style.width = progress + '%';
+            });
+        }
+
+        // Initialize scroll progress
+        addScrollProgress();
+
+        // Add glitch effect to title on hover
+        document.querySelector('.hero-content h1')?.addEventListener('mouseenter', function () {
+            this.style.animation = 'glitch 0.3s ease-in-out';
+            setTimeout(() => {
+                this.style.animation = '';
+            }, 300);
+        });
+    </script>
+</body>
+
+</html>
