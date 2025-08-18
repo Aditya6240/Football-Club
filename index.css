@@ -416,6 +416,11 @@ body {
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
   transition: transform 0.3s ease;
 }
+@media (max-width: 425px) {
+  .navbar-brand span {
+    display: none;
+  }
+}
 
 .hero-image:hover img {
   transform: scale(1.02) rotate(1deg);
@@ -1376,8 +1381,33 @@ img {
   position: relative;
   border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); */
   margin-bottom: 2rem;
+}
+
+#facilityCarousel {
+  max-width: 100%; /* Full width on all devices */
+  margin: auto;
+}
+
+#facilityCarousel .carousel-item img {
+  width: 100%;
+  height: 50vh; /* 50% of viewport height */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Adjust for smaller devices */
+@media (max-width: 768px) {
+  #facilityCarousel .carousel-item img {
+    height: 35vh; /* Smaller height for tablets/mobiles */
+  }
+}
+
+@media (max-width: 480px) {
+  #facilityCarousel .carousel-item img {
+    height: 30vh; /* Even smaller height for phones */
+  }
 }
 
 .image-placeholder {
@@ -1522,23 +1552,19 @@ img {
   box-shadow: 0 15px 35px rgba(255, 107, 53, 0.2);
 }
 
-.insta-image {
-  aspect-ratio: 1;
-  background: linear-gradient(
-    45deg,
-    var(--primary-orange),
-    var(--secondary-orange)
-  );
-  position: relative;
-  overflow: hidden;
+/* Make images cover the whole area */
+.insta-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
-.insta-image:nth-child(odd) {
-  background: linear-gradient(
-    135deg,
-    var(--light-orange),
-    var(--primary-orange)
-  );
+.insta-image {
+  aspect-ratio: 1;
+
+  position: relative;
+  overflow: hidden;
 }
 
 .post-content {

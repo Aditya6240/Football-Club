@@ -4,12 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Programs - Football Academy</title>
+    <title>Programs - Indian Elite Football Academy</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="Program.css">
+    <!-- Standard favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/Logo.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/Logo.png">
+
+    <!-- For Apple devices -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/Logo.png">
+
+    <!-- For Android/Chrome -->
+    <link rel="manifest" href="assets/Logo.png">
+
 
 </head>
 
@@ -28,7 +38,7 @@
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="index.html">
                 <img src="assets/Logo.png" alt="Logo" height="80" class="me-2">
-                <span>Indian Elite Academy</span>
+                <span style="font-size: medium;">Indian Elite Football Academy</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -62,7 +72,7 @@
                             football journey.
                         </p>
                         <div class="hero-buttons">
-                            <a href="#programs" class="cta-primary">
+                            <a href="Program.html#programs" class="cta-primary">
                                 Get Started Now <i class="fas fa-arrow-right"></i>
                             </a>
                             <a href="#video" class="cta-secondary">
@@ -149,51 +159,87 @@
         <div class="container">
             <h2 class="section-title fade-in-up">Our Training Programs</h2>
             <p class="section-subtitle fade-in-up">
-                Choose from our comprehensive range of training programs designed for different commitment levels and
-                goals.
+                Indian Elite Football Academy offers three core training pathways, each designed to develop players
+                technically,
+                tactically, physically, and mentally — while staying true to our core values of Discipline, Commitment,
+                Integrity,
+                Growth, and Community.
             </p>
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6">
                     <div class="program-card fade-in-up">
-                        <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                            alt="Residential Program" class="program-image">
+
+                        <!-- Inner carousel for multiple images -->
+                        <div id="residentialCarousel" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="assets/NPG_0359.JPG" class="d-block w-100 program-image"
+                                        alt="Residential Program 1">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/NPG_0363.JPG" class="d-block w-100 program-image"
+                                        alt="Residential Program 2">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/NPG_0383.JPG" class="d-block w-100 program-image"
+                                        alt="Residential Program 3">
+                                </div>
+                            </div>
+
+                            <!-- Carousel controls -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#residentialCarousel"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#residentialCarousel"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <!-- Card content -->
                         <div class="program-content">
                             <div class="program-badge">Full-Time</div>
                             <h3 class="program-title">Residential Program</h3>
                             <p class="program-description">
-                                Comprehensive boarding program for dedicated young footballers aged 12-18 with 24/7
-                                access to world-class facilities.
+                                An immersive, 24/7 training experience where athletes live on campus and follow a
+                                professional-style routine. Perfect for players seeking a focused environment with
+                                continuous
+                                coaching, fitness, and mentorship.
                             </p>
                             <ul class="program-features">
-                                <li>Daily intensive training sessions</li>
-                                <li>On-campus accommodation</li>
-                                <li>Academic integration</li>
-                                <li>Professional coaching staff</li>
-                                <li>Sports psychology guidance</li>
+                                <li>Intensive technical, tactical, and fitness training</li>
+                                <li>On-campus accommodation with full-time supervision</li>
+                                <li>Access to partner gym, swimming pool, and recovery facilities</li>
+                                <li>Nutritionist-supervised diet plans</li>
+                                <li>Balanced schedule: football, rest</li>
                             </ul>
-                            <a href="#" class="program-cta">Apply for Residential Program</a>
+                            <a href="Contact.html#form" class="program-cta">Apply for Residential Program</a>
                         </div>
                     </div>
                 </div>
+
                 <div class="col-lg-4 col-md-6">
                     <div class="program-card fade-in-up">
-                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                            alt="Non-Residential Program" class="program-image">
+                        <img src="assets/Ground.JPG" alt="Non-Residential Program" class="program-image">
                         <div class="program-content">
                             <div class="program-badge">Part-Time</div>
                             <h3 class="program-title">Non-Residential Program</h3>
                             <p class="program-description">
-                                Perfect for local players who want professional training while continuing their regular
-                                education with flexible scheduling.
+                                The same high-quality football coaching as our Residential Program, but designed for
+                                local players who return home after
+                                training. Ideal for balancing school and family commitments while still training at an
+                                elite level.
                             </p>
                             <ul class="program-features">
-                                <li>Flexible training schedule</li>
-                                <li>Age-appropriate development</li>
-                                <li>Weekend matches</li>
+                                <li>Evening and weekend training around school schedules.</li>
+                                <li>Full access to team training sessions and match opportunities.</li>
+                                <li>Personalised feedback and mentorship from coaches.</li>
+
                                 <li>Progress tracking</li>
                                 <li>Parent-coach communication</li>
                             </ul>
-                            <a href="#" class="program-cta">Book a Trial Class</a>
+                            <a href="Contact.html#form" class="program-cta">Join the Non-Residential Program</a>
                         </div>
                     </div>
                 </div>
@@ -203,19 +249,20 @@
                             alt="Individual Training" class="program-image">
                         <div class="program-content">
                             <div class="program-badge">Elite</div>
-                            <h3 class="program-title">High-Performance Training</h3>
+                            <h3 class="program-title">Elite Individual Training (High Performance)</h3>
                             <p class="program-description">
-                                Personalized one-on-one sessions designed for elite players with customized training
-                                plans based on individual goals.
+                                A customised program for players seeking extra attention beyond team training. Ideal for
+                                refining skills, boosting
+                                performance, or preparing for trials.
                             </p>
                             <ul class="program-features">
-                                <li>Personalized 1-on-1 sessions</li>
-                                <li>Customized training plans</li>
-                                <li>Elite player development</li>
-                                <li>Mental conditioning</li>
+                                <li>Personalised training plans targeting specific skill gaps.</li>
+                                <li>Technical mastery, positional awareness, and mental coaching.</li>
+                                <li>Video analysis and sports science input.</li>
+                                <li>Flexible scheduling around school or club commitments.</li>
                                 <li>Professional trial preparation</li>
                             </ul>
-                            <a href="#" class="program-cta">Book Individual Training</a>
+                            <a href="Contact.html#form" class="program-cta">Book High Performance Training</a>
                         </div>
                     </div>
                 </div>
@@ -235,7 +282,7 @@
                             soccer, racing features, football, basketball, gym exercises, and indoor sports, using the
                             latest gym technology.
                         </p>
-                        <a href="#" class="cta-primary">
+                        <a href="Program.html" class="cta-primary">
                             Learn More <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
@@ -274,28 +321,29 @@
                     <div class="social-links mt-3">
                         <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
                         <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.instagram.com/indianelitefootballacademy?igsh=aW85YTNyN3BjZm9j"
+                            class="me-3" target="_blank"><i class="fab fa-instagram"></i></a>
                         <a href="#" class="me-3"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-2 col-md-6 mb-4">
                     <h5>Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li class="mb-2"><a href="#home">Home</a></li>
-                        <li class="mb-2"><a href="#about">About Us</a></li>
-                        <li class="mb-2"><a href="#programs">Programs</a></li>
-                        <li class="mb-2"><a href="#facilities">Facilities</a></li>
-                        <li class="mb-2"><a href="#coaches">Coaches</a></li>
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                        <li class="mb-2"><a href="Program.html">Programs</a></li>
+                        <li class="mb-2"><a href="index.html">Facilities</a></li>
+                        <li class="mb-2"><a href="about.html#Coaches">Coaches</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-6 mb-4">
                     <h5>Programs</h5>
                     <ul class="list-unstyled">
-                        <li class="mb-2"><a href="#residential">Residential Program</a></li>
-                        <li class="mb-2"><a href="#non-residential">Non-Residential</a></li>
-                        <li class="mb-2"><a href="#individual">Individual Training</a></li>
-                        <li class="mb-2"><a href="#camps">Summer Camps</a></li>
-                        <li class="mb-2"><a href="#tournaments">Tournaments</a></li>
+                        <li class="mb-2"><a href="Program.html#programs">Residential Program</a></li>
+                        <li class="mb-2"><a href="Program.html#programs">Non-Residential</a></li>
+                        <li class="mb-2"><a href="Program.html#programs">Individual Training</a></li>
+                        <li class="mb-2"><a href="Program.html#programs">Summer Camps</a></li>
+                        <li class="mb-2"><a href="Program.html#programs">Tournaments</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-6 mb-4">

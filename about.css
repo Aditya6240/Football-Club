@@ -410,6 +410,11 @@ body {
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
   transition: transform 0.3s ease;
 }
+@media (max-width: 425px) {
+  .navbar-brand span {
+    display: none;
+  }
+}
 
 .hero-image:hover img {
   transform: scale(1.02) rotate(1deg);
